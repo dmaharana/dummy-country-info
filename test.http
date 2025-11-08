@@ -1,0 +1,13 @@
+@server = http://localhost:8080
+
+### Get all countries
+GET {{server}}/api/list/country
+
+### get filtered countries
+GET {{server}}/api/list/country?region=Europe
+
+### get filtered countries by partial name
+GET {{server}}/api/list/country?query=united
+
+### get country details
+GET {{server}}/api/info/country?query=united%20states
