@@ -12,12 +12,15 @@ A simple Go web application that provides country information through two REST e
 ## Endpoints
 
 ### GET /api/list/country
+
 Returns a list of countries based on partial name matching.
 
 **Query Parameters:**
+
 - `query` (optional): Partial country name for filtering
 
 **Examples:**
+
 ```bash
 # Get all countries
 curl http://localhost:8080/api/list/country
@@ -27,12 +30,15 @@ curl http://localhost:8080/api/list/country?query=united
 ```
 
 ### GET /api/info/country
+
 Returns detailed information about a specific country.
 
 **Query Parameters:**
+
 - `query` (required): Exact country name
 
 **Examples:**
+
 ```bash
 # Get info for United States
 curl http://localhost:8080/api/info/country?query=united%20states
@@ -44,18 +50,15 @@ curl http://localhost:8080/api/info/country?query=UNITED%20STATES
 ## Response Format
 
 ### Country List Response
+
 ```json
-[
-  {
-    "country_name": "united states"
-  },
-  {
-    "country_name": "united kingdom"
-  }
-]
+{
+  "countries": ["United States", "United Kingdom"]
+}
 ```
 
 ### Country Info Response
+
 ```json
 {
   "capital_city_name": "Washington D.C.",
@@ -82,6 +85,7 @@ The server will start on port 8080.
 ## Available Countries
 
 The application includes dummy data for 16 countries:
+
 - United States, Canada, United Kingdom, Germany, France
 - Japan, Australia, Brazil, India, China
 - Italy, Spain, Mexico, South Korea, Russia
